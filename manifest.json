@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "platform": "4.4.0",
+  "metadata": {
+    "appmode": "shiny",
+    "primary_rmd": null,
+    "primary_html": null,
+    "content_category": null,
+    "has_parameters": false
+  },
+  "packages": {
+    "shiny": {
+      "Source": "CRAN",
+      "Repository": "https://r-project.org",
+      "description": {
+        "Package": "shiny",
+        "Version": "1.9.1"
+      }
+    },
+    "ggplot2": {
+      "Source": "CRAN",
+      "Repository": "https://r-project.org",
+      "description": {
+        "Package": "ggplot2",
+        "Version": "3.5.1"
+      }
+    }
+  },
+  "files": {
+    "app.R": {
+      "checksum": ""
+    }
+  }
+}
